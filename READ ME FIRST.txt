@@ -1,0 +1,13 @@
+API TESTER
+
+1. Unzip this folder.
+2. Mac: double-click "Start on Mac.command".
+   Windows: double-click "Start on Windows.bat".
+3. The tool opens in your browser. When you are done, click Quit
+   or close the browser tab. You can then close the Terminal window.
+
+First time on a Mac, if it says the file can't be opened:
+  Click Done, open System Settings > Privacy & Security, scroll down,
+  click "Open Anyway", then double-click the file again.
+First time on Windows, if a blue warning appears: More info > Run anyway.
+Only do this if the file came from someone you trust.
